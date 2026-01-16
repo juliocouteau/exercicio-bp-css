@@ -1,0 +1,47 @@
+/* Reset padrão */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* Bloco: Lista de Produtos (Container) */
+.product-list {
+    max-width: 640px;
+    width: 100%;
+    margin: 56px auto;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-column-gap: 1%;
+}
+
+/* Bloco: Produto */
+.product {
+    /* Essencial para que bordas e padding não aumentem a largura do elemento */
+    box-sizing: border-box; 
+}
+
+/* Elemento: Imagem do Produto */
+.product__image {
+    width: 100%;
+    display: block; /* Remove espaços indesejados abaixo da imagem */
+}
+
+/* Elemento: Nome do Produto */
+.product__name {
+    font-size: 1.2em;
+    margin: 8px 0;
+}
+
+/* Elemento: Descrição do Produto */
+.product__description {
+    color: gray;
+}
+
+/* Modificador: Produto em Destaque */
+/* Altera o bloco base .product */
+.product--featured {
+    border: 2px solid gold;
+    padding: 8px;
+    background-color: #ffff42;
+}
